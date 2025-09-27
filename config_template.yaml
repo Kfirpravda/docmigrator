@@ -1,0 +1,70 @@
+# DocMigrator Configuration Template
+# Copy this file to 'docmigrator_config.yaml' and customize as needed
+
+# Output configuration
+output:
+  # Preserve document structure during conversion
+  preserve_structure: true
+
+  # Markdown flavor to use (github, commonmark, pandoc)
+  markdown_flavor: "github"
+
+  # Image format for extracted images (png, jpg, jpeg, gif, webp)
+  image_format: "png"
+
+  # Name of the folder to store extracted assets
+  assets_folder: "assets"
+
+  # Template for output filenames ({name}, {name}_{timestamp})
+  filename_template: "{name}"
+
+# Conversion behavior configuration
+conversion:
+  # Skip empty paragraphs in the output
+  skip_empty_paragraphs: true
+
+  # Preserve comments from Word documents
+  preserve_comments: false
+
+  # Extract images from documents
+  extract_images: true
+
+  # Preserve track changes information
+  preserve_track_changes: false
+
+  # Convert mathematical equations
+  convert_equations: true
+
+  # Format for tables (markdown, html)
+  table_format: "markdown"
+
+  # Maximum heading level to preserve (1-6)
+  max_heading_level: 6
+
+# Logging configuration
+logging:
+  # Log level (DEBUG, INFO, WARNING, ERROR)
+  level: "INFO"
+
+  # Optional log file path (null for no file logging)
+  file: null
+
+  # Enable console output
+  console_output: true
+
+  # Include timestamps in log messages
+  include_timestamps: true
+
+# Validation and quality check configuration
+validation:
+  # Validate document structure after conversion
+  validate_structure: true
+
+  # Check for broken links (not implemented in Phase 1)
+  check_links: false
+
+  # Verify that extracted images are valid
+  verify_images: true
+
+  # Maximum file size to process in MB
+  max_file_size_mb: 50
